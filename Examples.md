@@ -28,7 +28,7 @@ config({
 
 client.on("ready", () => {
 console.log(`${client.user.username} is now online!`);
-};
+});
 
 client.login(process.env.TOKEN);
 ```
