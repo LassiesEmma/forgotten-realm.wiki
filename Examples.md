@@ -1,5 +1,5 @@
 Basic Setup Example
-`
+```
 const { Client } = require("discord.js");
 
 const client = new Client({
@@ -11,10 +11,10 @@ console.log(`${client.user.username} is now online!`);
 };
 
 client.login("token");
-`
+```
 
 Basic Setup With COnfig Example
-`
+```
 const { Client } = require("discord.js");
 const { config } = require("dotenv");
 
@@ -31,4 +31,4 @@ console.log(`${client.user.username} is now online!`);
 };
 
 client.login(process.env.TOKEN);
-`
+```
