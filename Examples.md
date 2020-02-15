@@ -13,7 +13,7 @@ console.log(`${client.user.username} is now online!`);
 client.login("token");
 ```
 
-Basic Setup With COnfig Example
+Basic Setup With Config Example
 ```
 const { Client } = require("discord.js");
 const { config } = require("dotenv");
