@@ -8,7 +8,7 @@ const client = new Client({
 
 client.on("ready", () => {
 console.log(`${client.user.username} is now online!`);
-};
+});
 
 client.login("token");
 ```
